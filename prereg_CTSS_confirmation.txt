@@ -1,0 +1,6 @@
+Date: 2026-12-09
+Single pre-specified hypothesis: CTSS expression is higher in periodontitis gingiva than in healthy gingiva.
+Confirmatory data: new cohorts only (GSE223924; GSE106090 if suitable). GSE173078 is excluded because CTSS was prioritised after seeing it.
+Contrast: periodontitis vs healthy; peri-implantitis samples excluded.
+Method: limma-voom for counts (limma for microarray); covariates if available; two-sided alpha = 0.05; no multiplicity adjustment (single hypothesis).
+All results will be reported regardless of outcome.
