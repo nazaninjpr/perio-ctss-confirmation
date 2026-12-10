@@ -1,0 +1,9 @@
+Date: 2026-12-11
+Second addendum, written after viewing donor/cell counts, cell-type CTSS summaries and per-donor cell-type proportions, and before any donor-level expression test.
+1. The planned molar-only sensitivity analysis is not performed: only 2 periodontitis donors have molar samples, below the minimum of 3 donors per group. Sampling site differs between groups and cannot be adjusted for; this will be stated as a limitation.
+2. Pseudobulk uses raw counts read from the raw layer of the CELLxGENE h5ad file (summed per donor and cell type). The normalised matrix is used only for descriptive plots.
+3. Donor-level tests use normal vs periodontitis donors from GSE164241 and GSE152042, model: expression ~ disease + study (voom-limma on pseudobulk). Eligibility as in the first addendum: at least 3 donors per group, each with at least 10 cells of that cell type.
+4. The test result of interest is the CTSS row only. Across the eligible cell types, Benjamini-Hochberg adjustment is applied to the CTSS P values; whole-transcriptome results are not interpreted.
+5. Cell-type composition (proportion per donor) is described and compared with Wilcoxon tests within GSE164241 only; these comparisons are exploratory and uncorrected.
+6. The CTSS share per cell type (sum of normalised expression) is descriptive. Sample labels are GEO sample IDs; whether any patient contributed more than one sample is unverified.
+All results will be reported regardless of outcome.
