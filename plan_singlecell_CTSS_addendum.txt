@@ -1,0 +1,10 @@
+Date: 2026-12-11
+Addendum to plan_singlecell_CTSS.txt, written after looking at cell and donor counts only and before any expression analysis.
+Comparison: normal versus periodontitis only. Gingivitis cells are excluded (single study, no GEO accession).
+Disease-comparison studies: only studies that contain both groups (GSE164241 and GSE152042). GSE161267 (normal only) is excluded from disease comparisons.
+Model for donor-level pseudobulk: expression ~ disease + study.
+Cell-type labels: the standard "cell_type" column; "Annotated Cell Sets" only for descriptive plots.
+Eligibility: a cell type is tested only if at least 3 donors per group each have at least 10 cells of that type.
+Sensitivity analysis (planned): molar-only samples, because tooth type differs between groups.
+Descriptive questions 1 and 3 (where CTSS, MMP12, MMP13 are expressed) use normal and periodontitis cells from all studies.
+All results will be reported regardless of outcome.
