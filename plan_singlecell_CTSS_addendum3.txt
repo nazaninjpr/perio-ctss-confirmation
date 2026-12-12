@@ -1,0 +1,6 @@
+Date: 2026-12-12
+Addendum 3, written after the planned sample-level pseudobulk had been run and viewed.
+Deviation: GEO sample titles show samples with letter suffixes (PD161/PD161b; PD164/PD164b/PD164c) that likely come from the same patient, so the sample-level analysis (addendum 2) treats non-independent samples as independent. The analysis was repeated at patient level (suffix letters removed). The patient-level analysis is now the main single-cell result; the sample-level result is reported as the originally planned analysis. The patient-sample link is inferred from sample names and is not yet confirmed from the source paper.
+Result at the time of writing (CTSS, plasma cells): patient level log2FC 1.33, P 0.0038, BH adj.P 0.064; sample level adj.P 0.014.
+Composition tests were also repeated at patient level (13 normal, 5 periodontitis in GSE164241).
+All results will be reported regardless of outcome.
